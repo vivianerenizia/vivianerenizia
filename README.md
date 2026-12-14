@@ -9,20 +9,16 @@
 > [Meninas++](https://www.instagram.com/meninasmaismais_ufv/) (2019 - 2021)
 
 **Inmetrics**:
-> Data Scientist Tech Talent (Jan/2021 - Aug/2021)
+> Data Scientist Analyst (Jan/2021 - Dec/2025)
 
-> Junior Data Scientist (Sep/2021 - Oct/2024)
-
-> Mid Data Scientist (Nov/2024 - Present) 
+> AI Fullstack Engineer Developer (Jan/2026 - Present)
 
 **Career Interests**:
-> Data Science
-
 > Data Science for Generative AI
 
-> Data Engineering
+> AI Engineer
 
-> Data Analysis
+> Full Stack AI Software Engineer
 
 **Status:**
 
